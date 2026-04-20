@@ -1,0 +1,8 @@
+=== Solar Angular Diameter Experiment Analysis ===
+Number of Samples: 15
+Linear Fit: d = 0.009445 * L + (-0.012820)
+R-squared Value: 0.999124
+Measured Angular Diameter: 0.5411 degrees
+Relative Error vs Standard (0.533 deg): 1.525%
+Standard Error of Slope: 0.000078
+================================================
